@@ -1,12 +1,12 @@
 {
-  "name": "REBIRTH RPG 2.1 \u2014 Awakening",
+  "name": "REBIRTH RPG 2.3 \u2014 Save System",
   "short_name": "REBIRTH RPG",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#070b13",
-  "theme_color": "#070b13",
-  "description": "Tu sistema personal de evoluci\u00f3n.",
+  "background_color": "#050812",
+  "theme_color": "#050812",
+  "description": "Sistema RPG personal con guardado autom\u00e1tico local y copias de seguridad.",
   "icons": [
     {
       "src": "icons/icon-192.png",
